@@ -1,0 +1,35 @@
+:root { font-family: system-ui, sans-serif; line-height: 1.4; }
+body { background: #f6f7fb; margin: 0; }
+.container { max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 1 rem; }
+.card {
+    background: white; padding: 1rem; border-radius: 12 px;
+    box-shadow: 0 2px 12px rgba(0,0,0,.06); margin-bottom: 1rem;
+}
+.field { display: grid; gap: .35rem; margin-bottom: .75rem; }
+label { font-weight: 600; }
+.req { color: #c2185b; margin-left: .25rem; }
+input, button {
+    font: inherit;
+    padding: .6rem .7rem;
+    border-radius: 8px;
+    border: 1px solid #d0d4e0
+}
+input:focus {
+    outline: 2px solid #6c8cff33;
+    border-color: #6c8cff;
+}
+button {
+    background: #6c8cff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:hover { filter: brightness(0.95); }
+.error { color: b00020; margin: 0; font-size: .95rem; }
+.grid { display: grid; grid-template-columns: 120px 1fr; gap: .5rem .75rem; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: .5rem .6 rem; border-bottom: 1px solid #e8eaf3}
+.link { display: inline-block; margin-top: .75rem; color: #6c8cff; text-decoration: none; }
+.link:hover { text-decoration: underline; }

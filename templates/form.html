@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{%set title = "Enter Details" %}
+{%set heading = "Enter Details" %}
+{% block content %}
+<form method = "post" action = "{{ url_for('submit') }}" class = "card">
+    <div class = "field">
+        <label for = "name" > Name <span class = "req"> </span> </label>
+        <input id = "name" name = "name" type = "text" value = "{{ values.get('name','') }}" required>
+        {% if errors.get('name') %}
+            <p class = "error"> {{ errors['name']}} </p>
+        {% endif %}
+    </div>
+
+    <div class = "field">
+        <label for = "age"> Age </label>
+        <input id = "age" name = "age" type = "number" min = "0" value = "{{ values.get('age','') }}">
+        {% if errors.get('age') %}
+            <p class = "error" {{ errors['age'] }}></p>
+        {% endif %}
+    </div>
+
+    <div class = "field">
+        <label for = "title"> Title <span class = "req"> </span> </label>
+        <input id = "title" name = "title" type = "text" value = "{{ values.get('title','') }}" required>
+        {%if errors.get('title') %}
+            <p class = "error" {{errors['title']}}></p>
+        {% endif %}
+    </div>
+
+    <div class = "field">
+        <label for = "hometown"> Hometown </label>
+        <input id = "hometown" name = "hometown" type = "text" value = "{{ values.get('title','') }}">
+        {% if errors.get('hometown') %}
+            <p class = "error {{ errors['hometown'] }}"></p>
+        {% endif %}
+    </div>
+
+    <button type = "submit"> Submit </button>
+</form>
+
+{% endblock %}
